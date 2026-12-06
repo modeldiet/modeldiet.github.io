@@ -1,0 +1,73 @@
+/* Shared colors for the site, charts, and code examples. */
+:root {
+  color-scheme: light;
+  --background: #fff;
+  --surface: #f6f8fc;
+  --panel: #fff;
+  --ink: #202124;
+  --muted: #525866;
+  --border: #dce2ed;
+  --accent: #1859c7;
+  --accent-hover: #1346a2;
+  --accent-soft: #eaf2ff;
+  --button: #1a5ed0;
+  --button-hover: #174ea6;
+  --on-button: #fff;
+  --shadow: #16305c0d;
+  --code: #f8faff;
+  --code-head: #eff4fc;
+  --code-ink: #27354b;
+  --token-keyword: #174ea6;
+  --token-string: #334b88;
+  --token-number: #465e84;
+  --sans: Roboto, Arial, system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #111824;
+  --surface: #172031;
+  --panel: #192437;
+  --ink: #edf1f9;
+  --muted: #b0bdd1;
+  --border: #34435b;
+  --accent: #9cc3ff;
+  --accent-hover: #c0d8ff;
+  --accent-soft: #263c60;
+  --button: #a8caff;
+  --button-hover: #c5dcff;
+  --on-button: #142749;
+  --shadow: #0002;
+  --code: #152034;
+  --code-head: #202c43;
+  --code-ink: #dee8f8;
+  --token-keyword: #9cc3ff;
+  --token-string: #bfccff;
+  --token-number: #aac4e9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --background: #111824;
+    --surface: #172031;
+    --panel: #192437;
+    --ink: #edf1f9;
+    --muted: #b0bdd1;
+    --border: #34435b;
+    --accent: #9cc3ff;
+    --accent-hover: #c0d8ff;
+    --accent-soft: #263c60;
+    --button: #a8caff;
+    --button-hover: #c5dcff;
+    --on-button: #142749;
+    --shadow: #0002;
+    --code: #152034;
+    --code-head: #202c43;
+    --code-ink: #dee8f8;
+    --token-keyword: #9cc3ff;
+    --token-string: #bfccff;
+    --token-number: #aac4e9;
+  }
+}
